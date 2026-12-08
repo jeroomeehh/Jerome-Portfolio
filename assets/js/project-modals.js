@@ -392,9 +392,13 @@
 						<li>At the start of each class the lecturer generated a short numeric PIN, which students had a fixed time window to enter in order to be marked present.</li>
 						<li>Testing showed the PIN could be defeated by an automated process well inside that window, meaning attendance could be recorded without the student being present.</li>
 					</ul>
+					<div class="modal-img-placeholder modal-img-small" data-img="AC001"><img src="images/AC001.png" alt="Attendance check-in screen asking for the tutor's PIN within a time window" onerror="this.parentElement.style.display='none'"></div>
 
 					<h4>2. Key Weaknesses Identified</h4>
 					<p>Testing surfaced several design weaknesses in the check-in mechanism: the PIN was drawn from a very small keyspace, there was no rate limiting or request throttling, no account lockout or alerting on repeated failures, and no bot-detection challenge. Together these meant the verification step offered little meaningful protection against an automated attacker.</p>
+
+					<div class="modal-img-placeholder" data-img="AC002"><img src="images/AC002.png" alt="Automated test script finding the valid PIN in around 30 seconds" onerror="this.parentElement.style.display='none'"></div>
+					<div class="modal-img-placeholder modal-img-small" data-img="AC003"><img src="images/AC003.png" alt="Attendance recorded as present after the automated test" onerror="this.parentElement.style.display='none'"></div>
 
 					<h4>3. Risk Analysis &amp; Findings</h4>
 					<p>This exercise highlights several real security weaknesses in the target system's design:</p>
